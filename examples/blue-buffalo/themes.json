@@ -1,0 +1,11 @@
+{
+ "Digestive upset": ["diarrh", "vomit", "throw up", "threw up", "loose stool", "soft stool", "upset stomach", "upset tummy", "runny", "bloody stool", "gas"],
+ "Won't eat it (palatability)": ["won't eat", "wont eat", "will not eat", "refuse", "wouldn't eat", "would not eat", "won't touch", "turned (his|her|their) nose", "walk(ed|s)? away", "picky", "finicky"],
+ "Itching and allergies": ["itch", "scratch", "allerg", "hot spot", "paw lick", "licking (his|her) paws", "skin"],
+ "Hidden chicken in other proteins": ["contains chicken", "has chicken", "chicken in it", "chicken broth", "chicken fat", "chicken meal", "allergic to chicken", "chicken allerg"],
+ "Batch or formula change": ["new formula", "formula change", "changed the formula", "bad batch", "different batch", "not the same", "smells different", "looks different", "different color"],
+ "Can fill and texture": ["half (empty|full|filled)", "watery", "mushy", "soupy", "all gravy", "mostly gravy", "too much gravy"],
+ "Kibble size": ["kibble (is |was )?(too )?(big|large|small)", "pieces (are|were) (too )?(big|large)", "too big for", "kibble size"],
+ "Authenticity and seller": ["counterfeit", "fake", "third party", "3rd party", "not authentic", "don't sell to amazon", "do not sell to amazon", "expired"],
+ "Price": ["expensive", "price", "pricey", "overpriced", "cost"]
+}

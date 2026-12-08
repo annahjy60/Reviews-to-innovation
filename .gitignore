@@ -1,0 +1,6 @@
+data/raw/
+*.duckdb
+*.duckdb.tmp/
+evidence/
+.DS_Store
+__pycache__/
